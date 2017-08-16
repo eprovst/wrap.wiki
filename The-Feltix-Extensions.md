@@ -6,7 +6,7 @@ Language mode, defined by a tag in the title page eg.
 
 (See [[languages|Language-modes]] for the standardised translations).
 
-**Every language mode should support the English notation for all elements**.
+**Every language mode should support the English notation for all elements save for *Acts* and *End of acts***.
 
 For simplicity's sake the following is for the English mode.
 
