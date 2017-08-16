@@ -1,0 +1,6 @@
+The [Fountain specification](https://fountain.io/syntax) defines a Title Page, which is also useful to add metadata to your script, much of Feltix's behaviour is based on this metadata.
+
+### Type
+This is the most important field, it specifies the kind of script we're dealing with. Currently Feltix supports the following script types:
+- Screenplay (default)
+- Stageplay
