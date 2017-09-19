@@ -15,9 +15,7 @@ Act tag: 'ACT'
 End of act tag: 'END OF ACT'
 
 More tag: '(MORE)'  
-cont'd tag: '(cont'd)'  
-Continued tag end of page: '(CONTINUED)'  
-Continued tag begin of page: 'CONTINUED:'
+cont'd tag: '(cont'd)'
 
 ## Dutch/Flemish : Nederlands/Vlaams
 Scene tag: 'Scène'  
@@ -26,9 +24,7 @@ Act tag: 'BEDRIJF'
 End of act tag: 'EINDE BEDRIJF'
 
 More tag: '(MEER)'  
-cont'd tag: '(verder)'  
-Continued tag end of page: '(VERVOLGD)'  
-Continued tag begin of page: 'VERVOLG:'
+cont'd tag: '(verder)'
 
 ## French : Français
 Scene tag: 'Scène'  
@@ -37,6 +33,4 @@ Act tag: 'ACTE'
 End of act tag: 'FIN D'ACTE'
 
 More tag: '(PLUS)'  
-cont'd tag: '(suite)'  
-Continued tag end of page: '(CONTINUÉ)  
-Continued tag begin of page: 'SUITE:'
+cont'd tag: '(suite)'
