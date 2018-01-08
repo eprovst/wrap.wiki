@@ -4,3 +4,6 @@ The [Fountain specification](https://fountain.io/syntax) defines a Title Page, w
 This is the most important field, it specifies the kind of script we're dealing with. Currently Feltix supports the following script types:
 - Screenplay (default)
 - Stageplay
+
+### Draft date, Notes, Contact and Copyright
+These are used by Feltix PDF to generate the footer of the title page.
