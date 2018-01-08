@@ -4,7 +4,7 @@ By default Feltix uses standard [Fountain](https://www.fountain.io/), however wh
 Language mode, defined by a tag in the title page eg.
 - `Language: French`
 
-(See [[languages|Language-modes]] for the standardised translations).
+(See [[languages|Language-modes]] for the standardized translations).
 
 **Every language mode should support the English notation for all elements save for *Acts* and *End of acts***.
 
@@ -16,7 +16,7 @@ Can be forced by using a `%` sign at the start of the line.
 
 ### End of acts:
 Starts with `END OF ACT`.  
-Can be forced by using `%/` at the start of the line.
+Can be forced by using `%/` at the start of the line, will become `%!` in a future version.
 
 ### Scene:
 A slug line can now also begin with `Scene`.
