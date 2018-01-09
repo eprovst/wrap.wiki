@@ -4,8 +4,11 @@ Installing on macOS requires two steps:
    open it and drag `Feltix.app` into you Applications folder.
 
 2. To make the command available from the terminal you open Terminal and execute:  
-   `ln -s /Applications/feltix.app/Contents/MacOS/feltix /usr/local/bin/feltix`  
-    This way when you type `feltix`, the shell is able to find the executable.
+   ```
+   sudo mkdir -p /usr/local/bin
+   sudo ln -s /Applications/feltix.app/Contents/MacOS/feltix /usr/local/bin/feltix
+   ```
+   This way when you type `feltix`, the shell is able to find the executable.
 
 And you're ready to go!
 
