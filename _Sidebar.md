@@ -1,0 +1,7 @@
+- [[Home]]
+- [[FAQ]]
+- [[Feltix Metadata]]
+- Installation
+  - [[Installing on macOS]]
+- [[The Feltix Extensions]]
+  - [[Language modes]]
