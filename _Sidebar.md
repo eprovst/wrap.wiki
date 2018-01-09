@@ -2,6 +2,7 @@
 - [[FAQ]]
 - [[Feltix Metadata]]
 - Installation
+  - [[Installing on Linux]]
   - [[Installing on macOS]]
 - [[The Feltix Extensions]]
   - [[Language modes]]
