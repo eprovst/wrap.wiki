@@ -1,0 +1,6 @@
+We distribute Feltix on Linux using snaps, so you will need `snapd` to be installed on your system (most major distros come with it preinstalled).
+
+When that is done you'll only have to run `snap install feltix` and your good to go.
+
+For the bet experience we do however recommend you install Courier Prime on your system, which is freely available
+on [Quote-Unquote Apps website](https://quoteunquoteapps.com/courierprime/).
