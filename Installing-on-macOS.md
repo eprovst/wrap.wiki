@@ -10,4 +10,4 @@ Installing on macOS requires two steps:
 And you're ready to go!
 
 For the best experience we do however recommend you install Courier Prime on your system, which is freely available
-on [Quote-Unquote Apps website](https://quoteunquoteapps.com/courierprime/).
+on [Quote-Unquote Apps's website](https://quoteunquoteapps.com/courierprime/).
