@@ -6,3 +6,8 @@ Installing on macOS requires two steps:
 2. To make the command available from the terminal you open Terminal and execute:  
    `ln -s /Applications/feltix.app/Contents/MacOS/feltix /usr/local/bin/feltix`  
     This way when you type `feltix`, the shell is able to find the executable.
+
+And you're ready to go!
+
+For the best experience we do however recommend you install Courier Prime on your system, which is freely available
+on [Quote-Unquote Apps website](https://quoteunquoteapps.com/courierprime/).
