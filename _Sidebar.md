@@ -1,6 +1,7 @@
 - [[Home]]
 - [[FAQ]]
 - [[Feltix Metadata]]
+- [[Fonts]]
 - Installation
   - [[Installing on Linux]]
   - [[Installing on macOS]]
