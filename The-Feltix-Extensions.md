@@ -1,14 +1,14 @@
 By default Feltix uses standard [Fountain](https://www.fountain.io/), however when you use the file extension `.feltix` or `.ftx` it parses your script using the Feltix Extensions:
 
-### Language modes:
-Language mode, defined by a tag in the title page eg.
+### Changing language:
+The language mode, is set by a tag in the title page eg.
 - `Language: French`
 
-(See [[languages|Language-modes]] for the standardized translations).
+(See [[languages|Languages]] for the standardized translations).
 
 **Every language mode should support the English notation for all elements save for *Acts* and *End of acts***.
 
-For simplicity's sake the following is for the English mode.
+For simplicity's sake the following is in English.
 
 ### Acts:
 Begin with `ACT`.  
