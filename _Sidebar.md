@@ -7,4 +7,4 @@
   - [[Installing on macOS]]
   - [[Installing on Windows]]
 - [[The Feltix Extensions]]
-  - [[Language modes]]
+  - [[Languages]]
