@@ -17,6 +17,8 @@ End of act tag: 'END OF ACT'
 More tag: '(MORE)'  
 cont'd tag: '(cont'd)'
 
+Scene headings: 'INT.', 'EXT.', 'INT./EXT.', 'I/E' and 'EST.' (establishing).
+
 ## Dutch/Flemish : Nederlands/Vlaams
 Scene tag: 'Scène'  
 Transition tag: 'NAAR:'  
@@ -26,6 +28,8 @@ End of act tag: 'EINDE BEDRIJF'
 More tag: '(MEER)'  
 cont'd tag: '(verder)'
 
+Scene headings: 'BIN.', 'BUI.', 'BIN./BUI.', 'BI/BU' and 'OPEN.' ('openend').
+
 ## French : Français
 Scene tag: 'Scène'  
 Transition tag: 'À:'  
@@ -34,3 +38,5 @@ End of act tag: 'FIN D'ACTE'
 
 More tag: '(PLUS)'  
 cont'd tag: '(suite)'
+
+Scene headings: 'INT.', 'EXT.', 'INT./EXT.' and 'I/E'.
