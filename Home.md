@@ -1,4 +1,4 @@
-Feltix is a commandline tool written in Go that is able to take in [Fountain](https://www.fountain.io) (or Fountain with some [[extensions|The-Feltix-Extensions]]) and deliver you a:
+Feltix is a commandline tool written in Go that is able to take in [Fountain](https://www.fountain.io) or [[Feltix|Feltix-format]] files and deliver you a:
 - HTML website, or
 - PDF file
 
