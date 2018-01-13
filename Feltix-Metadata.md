@@ -7,3 +7,6 @@ This is the most important field, it specifies the kind of script we're dealing 
 
 ### Draft date, Notes, Contact and Copyright
 These are used by Feltix PDF to generate the footer of the title page.
+
+### Language
+Part of the [[Feltix format|Feltix-format]] spec. Selects what language to use for tags, English tags however (mostly) keep their original meaning in every language mode.
