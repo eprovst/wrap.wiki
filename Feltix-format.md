@@ -6,7 +6,7 @@ The language mode, is set by a tag in the title page eg.
 
 (See [[languages|Languages]] for the standardized translations).
 
-**Every language mode should support the English notation for all elements save for *Acts* and *End of acts***.
+**Every language mode should support the English notation for all elements save for `Scene`, `ACT` and `END OF ACT`**.
 
 For simplicity's sake the following is in English.
 
