@@ -16,7 +16,11 @@ Can be forced by using a `%` sign at the start of the line.
 
 ### End of acts:
 Starts with `END OF ACT`.  
-Can be forced by using `%/` at the start of the line, will become `%!` in a future version.
+Can be forced by using `%!` at the start of the line.
+
+> **Note:**  
+> This was `%/` in an earlier version, if you wrote your script using this
+> tag, please update to the most recent hotfix.
 
 ### Scene:
 A slug line can now also begin with `Scene`.
