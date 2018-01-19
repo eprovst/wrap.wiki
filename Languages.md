@@ -19,7 +19,7 @@ cont'd tag: '(cont'd)'
 
 Scene headings: 'INT.', 'EXT.', 'INT./EXT.', 'I/E' and 'EST.' (establishing).
 
-## French : Français
+## French: Français
 Scene tag: 'Scène'  
 Transition tag: 'À:'  
 Act tag: 'ACTE'  
@@ -30,7 +30,9 @@ cont'd tag: '(suite)'
 
 Scene headings: 'INT.', 'EXT.', 'INT./EXT.' and 'I/E'.
 
-## German/Deutsch
+## German: Deutsch
+> Scheduled for next release
+
 Scene tag: 'Szene'  
 Transition tag: 'ZU:'  
 Act tag: 'AKT'  
@@ -41,7 +43,7 @@ cont'd tag: '(fortges.)'
 
 Scene headings: 'INT.', 'EXT.', 'INT./EXT.', 'I/E' and 'ETABL.' ('etablierend').
 
-## Dutch/Flemish : Nederlands/Vlaams
+## Dutch/Flemish: Nederlands/Vlaams
 Scene tag: 'Scène'  
 Transition tag: 'NAAR:'  
 Act tag: 'BEDRIJF'  
