@@ -31,8 +31,6 @@ cont'd tag: '(suite)'
 Scene headings: 'INT.', 'EXT.', 'INT./EXT.' and 'I/E'.
 
 ## German: Deutsch
-> Scheduled for next release
-
 Scene tag: 'Szene'  
 Transition tag: 'ZU:'  
 Act tag: 'AKT'  
