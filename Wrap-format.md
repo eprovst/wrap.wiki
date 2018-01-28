@@ -1,4 +1,4 @@
-By default Feltix uses standard [Fountain](https://www.fountain.io/), however when you use the file extension `.feltix` or `.ftx` it parses your script using the Feltix Extensions:
+By default Wrap uses standard [Fountain](https://www.fountain.io/), however when you use the file extension `.wrap` it parses your script using the Wrap Extensions:
 
 ### Changing language:
 The language mode, is set by a tag in the title page eg.
