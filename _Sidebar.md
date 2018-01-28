@@ -1,10 +1,10 @@
 - [[Home]]
 - [[FAQ]]
-- [[Feltix Metadata]]
+- [[Wrap Metadata]]
 - [[Fonts]]
 - Installation
   - [[Installing on Linux]]
   - [[Installing on macOS]]
   - [[Installing on Windows]]
-- [[Feltix format]]
+- [[Wrap format]]
   - [[Languages]]
