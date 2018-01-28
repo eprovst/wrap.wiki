@@ -1,7 +1,7 @@
-This file contains te translations used by Feltix and can be used a guidance when implementing the Feltix Extensions.
+This file contains te translations used by Wrap and can be used a guidance when implementing the Wrap Extensions.
 
 ### A note on accents
-Often when capitalising text accents are left out, but this isn't always consistent. In this document we show the form with accents, however during implementation one should keep this fact in mind.
+Often when capitalizing text accents are left out, but this isn't always consistent. In this document we show the form with accents, however during implementation one should keep this fact in mind.
 
 ### Contributing
 This list should of course grow: if you have a set of translations or see any errors, please contact ElecProg <<evert.provoost@gmail.com>>.
