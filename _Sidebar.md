@@ -1,4 +1,5 @@
 - [[Home]]
+- [[Basic usage]]
 - [[FAQ]]
 - [[Wrap Metadata]]
 - [[Fonts]]
