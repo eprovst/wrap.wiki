@@ -13,8 +13,5 @@ Exporting a file to a specific format is as easy as:
 
 Wrap will automatically write the result to a file in the same directory, with the same name and the appropriate extension.
 
-If you want to change the output directory you can use I/O redirection, *eg.* `wrap pdf script.wrap > ../myScript.pdf`
+If you want to change the output directory you can use the out flag, *eg.* `wrap pdf script.wrap --out ../myScript.pdf`
 will write the resulting PDF-file as myScript.pdf in the parent directory.
-
-> **Note to Windows users:**  
-> It's currently impossible to pipe binary data in the PowerShell, for redirection to work, you have to use the Command prompt.
