@@ -12,3 +12,7 @@ We use Unicode throughout the program so Fountain/Wrap files with non ASCII char
 If you use the Cyrillic alphabet you can use the adapted Courier Prime by Dmitry Novikov <http://dimkanovikov.pro/courierprime/>.
 
 When the language you speak uses the Greek alphabet and you use Windows or macOS, remove Courier Prime. Wrap will fallback on Courier New which does support the Greek alphabet.
+
+> **Note about future v0.2.0**  
+> The next version includes font selection and FreeMono, the latter supports most languages and is available on
+> all target platforms.
