@@ -1,7 +1,7 @@
 ### Installing
 We distribute Wrap on Linux using snaps, visit <https://snapcraft.io/wrap> for more information.
 
-To use PDF export you'll also have to install Courier Prime on your system, which is freely available
+For the best results you might also want to install Courier Prime on your system, which is freely available
 on [Quote-Unquote Apps's website](https://quoteunquoteapps.com/courierprime/).
 
 ### Updating
