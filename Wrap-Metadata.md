@@ -5,7 +5,7 @@ This is the most important field, it specifies the kind of script we're dealing 
 - Screenplay (default)
 - Stageplay
 
-### Draft date, Notes, Contact and Copyright
+### Title, Subtitle, Draft date, Notes, Contact and Copyright
 These are used by Wraparound PDF to generate the footer of the title page.
 
 ### Language
