@@ -6,7 +6,7 @@ This is the most important field, it specifies the kind of script we're dealing 
 - Stageplay
 
 ### Title, Subtitle, Draft date, Notes, Contact and Copyright
-These are used by Wraparound PDF to generate the footer of the title page.
+These are used by Wraparound PDF to generate the title page.
 
 ### Language
 Part of the [[Wrap format]] spec. Selects what language to use for tags, English tags however (mostly) keep their original meaning in every language mode.
