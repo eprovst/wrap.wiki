@@ -7,5 +7,7 @@
   - [[Installing on Linux]]
   - [[Installing on macOS]]
   - [[Installing on Windows]]
+  - [[Installing elsewhere]]
+  - [[Use development version]]
 - [[Wrap format]]
   - [[Languages]]
