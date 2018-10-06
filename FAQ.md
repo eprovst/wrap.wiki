@@ -1,16 +1,27 @@
 This page gives solutions to some frequently asked questions, and common problems:
 
-#### When I try to make a PDF, Wrap gives a warning: `no Courier Prime installed`
+#### When I use Wrap there are no scene numbers.
+Scene numbers are added to production scripts, simply add `--production` or `-p` to you command.
+
+Wrap is designed to easily fit in the usual workflow where most of your writing happens during the spec phase of you script where scene numbers are usually omitted.
+
+#### When I try to make a PDF, Wrap gives a warning: `no Courier Prime installed`.
 
 For the best results Wrap uses Courier Prime by Alan Dague-Greene, which you can download for free from the [Quote-Unquote Apps's website](https://quoteunquoteapps.com/courierprime/).
 
 If we don't find said font we fall back on Courier New and finally GNU FreeFont FreeMono, and give a warning about the fonts not being available.
+
+Alternatively you can specify your own typeface using the `--font` flag.
+
+#### Where does Wrap search for fonts?
+
+Wrap searches for the specified font files in the current working directory and system folders where fonts are usually installed.
 
 #### I want to write in a non-Latin language, is this possible with Wrap?
 We use Unicode throughout the program so Fountain/Wrap files with non ASCII characters will be processed fine, however when exporting to PDF, Wrap uses Courier Prime by default which does not support non-Latin alphabets. Luckily there are solutions for most left to right languages:
 
 If you use the Cyrillic alphabet you can use the adapted Courier Prime by Dmitry Novikov <http://dimkanovikov.pro/courierprime/>.
 
-When the language you speak uses the Greek alphabet you can use the flags `--use-courier-new` or `--use-freemono` to use one of those typefaces.
+When the language you speak uses the Greek alphabet you can use the flags `--use-courier-new` or `--use-freemono` to use one of those typefaces. Alternatively you can select your own font using the `--font` flag.
 
 If you speak a RTL language Wrap is not recommended as it will always set text LTR.
