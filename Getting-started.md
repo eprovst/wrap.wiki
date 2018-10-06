@@ -24,7 +24,11 @@ Wrap will automatically write the result to a file in the same directory, with t
 If you want to change the output directory you can use the out flag, *eg.* `wrap pdf script.wrap --out ../myScript.pdf`
 will write the resulting PDF-file as myScript.pdf in the parent directory.
 
-## Piping
+## Going into production
+By default Wrap doesn't add scene numbers to it's output as is expected from a spec script. Once you go into production you can add scene numbers by adding the `--production` or `-p` flag to your command.
+
+## Advanced usage
+### Piping
 > **Note:**  
 > Unlike on most other platforms the PowerShell won't pipe binary data so it's unfortunately not possible
 > to pipe the result of an exported PDF.
