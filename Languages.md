@@ -1,10 +1,10 @@
-This file contains te translations used by Wrap and can be used a guidance when implementing the Wrap Extensions.
+This file contains the translations used by Wrap and can be used a guidance when implementing the Wrap Extensions.
 
 ### A note on accents
 Often when capitalizing text accents are left out, but this isn't always consistent. In this document we show the form with accents, however during implementation one should keep this fact in mind.
 
 ### Contributing
-This list should of course grow: if you have a set of translations or see any errors, please contact ElecProg <<evert.provoost@gmail.com>>.
+This list should of course grow: if you have a set of translations or see any errors, please contact elecprog <<evert.provoost@gmail.com>>.
 
 ## English
 This is included as reference.
