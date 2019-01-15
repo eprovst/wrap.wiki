@@ -1,7 +1,7 @@
 - [[Home]]
 - [[Getting started]]
 - [[FAQ]]
-- [[Wrap Metadata]]
+- [[Title Page]]
 - [[Fonts]]
 - Installation
   - [[Installing on Linux]]
