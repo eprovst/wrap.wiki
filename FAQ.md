@@ -48,3 +48,5 @@ You can change those tags by adding `ContdTag` and `MoreTag` fields respectively
 ContdTag: (SUITE)
 MoreTag: (PLUS)
 ```
+
+Note that French is supported and that the same result could be achieved by adding `Language: French` instead.
