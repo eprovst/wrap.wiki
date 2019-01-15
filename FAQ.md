@@ -13,6 +13,14 @@ If we don't find said font we fall back on Courier New and finally GNU FreeFont 
 
 Alternatively you can specify your own typeface using the `--font` flag.
 
+#### I like to write my screenplays in multiple files, how do I give multiple files to Wrap?
+
+Wrap supports piping so on Linux and macOS you can simply use `cat`, eg.
+
+```cat scene1.wrap scene2.wrap | wrap pdf -o myScript.pdf```
+
+On non-unix platforms you could install a `cat` analogue or first use a tool that joins text files.
+
 #### Where does Wrap search for fonts?
 
 Wrap searches for the specified font files in the current working directory and system folders where fonts are usually installed.
