@@ -15,7 +15,7 @@ Act tag: 'ACT'
 End of act tag: 'END OF ACT'
 
 More tag: '(MORE)'  
-cont'd tag: '(cont'd)'
+cont'd tag: '(CONT'D)'
 
 Scene headings: 'INT.', 'EXT.', 'INT./EXT.', 'I/E' and 'EST.' (establishing).
 
@@ -26,7 +26,7 @@ Act tag: 'ACTE'
 End of act tag: 'FIN D'ACTE'
 
 More tag: '(PLUS)'  
-cont'd tag: '(suite)'
+cont'd tag: '(SUITE)'
 
 Scene headings: 'INT.', 'EXT.', 'INT./EXT.' and 'I/E'.
 
@@ -37,7 +37,7 @@ Act tag: 'AKT'
 End of act tag: 'ENDE DES AKTS' or 'ENDE DES AKTES'
 
 More tag: '(MEHR)'  
-cont'd tag: '(fortges.)'
+cont'd tag: '(FORTGES.)'
 
 Scene headings: 'INT.', 'EXT.', 'INT./EXT.', 'I/E' and 'ETABL.' ('etablierend').
 
@@ -48,6 +48,6 @@ Act tag: 'BEDRIJF'
 End of act tag: 'EINDE BEDRIJF'
 
 More tag: '(MEER)'  
-cont'd tag: '(verder)'
+cont'd tag: '(VERDER)'
 
 Scene headings: 'BIN.', 'BUI.', 'BIN./BUI.', 'BI/BU' and 'OPEN.' ('openend').
