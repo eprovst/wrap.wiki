@@ -9,7 +9,9 @@ This is the most important field, it specifies the kind of script we're dealing 
 These are used by Wraparound PDF to generate the title page.
 
 ### Language
-Part of the [[Wrap format]] spec. Selects what language to use for tags, English tags however (mostly) keep their original meaning in every language mode.
+Used to select what tags should be used by PDF output.
+
+In a [[wrap file|Wrap-format]] it also selects what language to use for tags, English tags however (mostly) keep their original meaning in every language mode.
 
 ### ContdTag
 **To be added in v0.2.3**  
