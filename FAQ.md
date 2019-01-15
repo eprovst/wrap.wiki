@@ -33,3 +33,18 @@ If you use the Cyrillic alphabet you can use the adapted Courier Prime by Dmitry
 When the language you speak uses the Greek alphabet you can use the flags `--use-courier-new` or `--use-freemono` to use one of those typefaces. Alternatively you can select your own font using the `--font` flag.
 
 If you speak a RTL language Wrap is not recommended as it will always set text LTR.
+
+#### I prefer `(cont'd)` to be in lower case, can I change this?
+
+**Note for 0.2.3 prerelease only, currently this is the default**  
+Of course simply add `ContdTag: (cont'd)` to the title page section of your script.
+
+#### I'm writing a script in a unsupported language, can I change `(CONT'D)` and `(MORE)`?
+
+**Will be added in 0.2.3**  
+You can change those tags by adding `ContdTag` and `MoreTag` fields respectively to the title page, eg.
+
+```
+ContdTag: (SUITE)
+MoreTag: (PLUS)
+```
