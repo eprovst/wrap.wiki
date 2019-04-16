@@ -36,12 +36,10 @@ If you speak a RTL language Wrap is not recommended as it will always set text L
 
 #### I prefer `(cont'd)` to be in lower case, can I change this?
 
-**Note for 0.2.3 prerelease only, currently this is the default**  
-Of course simply add `ContdTag: (cont'd)` to the title page section of your script.
+Of course, simply add `ContdTag: (cont'd)` to the title page section of your script.
 
-#### I'm writing a script in a unsupported language, can I change `(CONT'D)` and `(MORE)`?
+#### I'm writing a script in an unsupported language, can I change `(CONT'D)` and `(MORE)`?
 
-**Will be added in 0.2.3**  
 You can change those tags by adding `ContdTag` and `MoreTag` fields respectively to the title page, eg.
 
 ```
