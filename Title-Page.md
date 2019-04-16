@@ -14,9 +14,7 @@ Used to select what tags should be used by PDF output.
 In a [[wrap file|Wrap-format]] it also selects what language to use for tags, English tags however (mostly) keep their original meaning in every language mode.
 
 ### ContdTag
-**To be added in v0.2.3**  
 Sets a custom string to be used in place of `(CONT'D)` in PDF output.
 
 ### MoreTag
-**To be added in v0.2.3**  
 Sets a custom string to be used in place of `(MORE)` in PDF output.
