@@ -14,14 +14,14 @@ Wrap is a commandline tool so you'll first have to open a terminal prompt and na
 
 # Exporting `.fountain` and `.wrap` files
 > **Hint:**  
-> For general help use `wrap help`, for specific help for a subcommand use `wrap help [subcommand]`
+> For general help use `wrap --help`, for specific help for a subcommand use `wrap [subcommand] --help`
 
 Exporting a file to a specific format is as easy as:  
 `wrap html path/to/script.fountain` or `wrap pdf path/to/other/script.wrap`
 
 Wrap will automatically write the result to a file in the same directory, with the same name and the appropriate extension.
 
-If you want to change the output directory you can use the out flag, *eg.* `wrap pdf script.wrap --out ../myScript.pdf`
+If you want to change the output file and/or directory you can use the out flag, *eg.* `wrap pdf script.wrap --out ../myScript.pdf`
 will write the resulting PDF-file as myScript.pdf in the parent directory.
 
 ## Going into production
