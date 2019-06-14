@@ -8,5 +8,6 @@
   - [[Installing on macOS]]
   - [[Installing on Windows]]
   - [[Installing elsewhere]]
+- [[Notes on Fountain]]
 - [[Wrap format]]
   - [[Languages]]
