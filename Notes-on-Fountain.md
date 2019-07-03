@@ -8,5 +8,5 @@ An empty line is a line with nothing on it or only one space, starting from vers
 
 Fountain specifies that all empty lines within an action segment should be considered deliberate, however nowhere is specified where action ends. Ignoring empty lines between action and another segment feels like the cleanest interpretation, as this allows you for instance to leave some more lines between action and the next slug line without risking breaking the layout.
 
-### `I./E.` Can also start a scene
+### `I./E.` can also start a scene
 This one is also accepted in most implementations, although not explicitly stated in the specification.
