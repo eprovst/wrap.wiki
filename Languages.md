@@ -51,3 +51,14 @@ More tag: '(MEER)'
 cont'd tag: '(VERDER)'
 
 Scene headings: 'BIN.', 'BUI.', 'BIN./BUI.', 'BI/BU' and 'OPEN.' ('openend').
+
+## Italian: Italiano
+Scene tag: 'Scena'  
+Transition tag: 'A:'  
+Act tag: 'ATTO'  
+End of act tag: 'FINE ATTO'
+
+More tag: '(SEGUE)'  
+cont'd tag: '(CONTINUA)'
+
+Scene headings: 'INT.', 'EXT.', 'INT./EXT.', 'I/E', 'D'AMB.' and 'AMB.' ('totale d'ambiente').
