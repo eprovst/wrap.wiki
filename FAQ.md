@@ -1,9 +1,14 @@
 This page gives solutions to some frequently asked questions, and common problems:
 
 #### When I use Wrap there are no scene numbers.
+
 Scene numbers are added to production scripts, simply add `--production` or `-p` to you command.
 
 Wrap is designed to easily fit in the usual workflow where most of your writing happens during the spec phase of you script where scene numbers are usually omitted.
+
+#### How can I change the page size of the PDF output?
+
+You can either specify the page size via the `--page-size` flag, e.g. `wrap pdf --page-size a4 MyScript.wrap`. Or by adding a field to the title page section of your document, e.g. `PageSize: letter`.
 
 #### When I try to make a PDF, Wrap gives a warning: `no Courier Prime installed`.
 
