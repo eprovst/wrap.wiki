@@ -13,7 +13,7 @@ Used to select what tags should be used by PDF output.
 
 In a [[wrap file|Wrap-format]] it also selects what language to use for tags, English tags however (mostly) keep their original meaning in every language mode.
 
-### PageSize **new v0.3.1**
+### PageSize
 Sets the page size. Possible values: `letter` (default) or `a4`.
 
 ### ContdTag
