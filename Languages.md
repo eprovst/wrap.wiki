@@ -28,7 +28,7 @@ End of act tag: 'FIN D'ACTE'
 More tag: '(PLUS)'  
 cont'd tag: '(SUITE)'
 
-Scene headings: 'INT.', 'EXT.', 'INT./EXT.' and 'I/E'.
+Scene headings: 'INT.', 'EXT.', 'INT./EXT.', 'I/E' and 'EST.'.
 
 ## German: Deutsch
 Scene tag: 'Szene'  
@@ -62,3 +62,14 @@ More tag: '(SEGUE)'
 cont'd tag: '(CONTINUA)'
 
 Scene headings: 'INT.', 'EXT.', 'INT./EXT.', 'I/E', 'D'AMB.' and 'AMB.' ('totale d'ambiente').
+
+## Spanish: Español
+Scene tag: 'Escena'  
+Transition tag: 'A:'  
+Act tag: 'ACTO'  
+End of act tag: 'FIN DE ACTO'
+
+More tag: '(MÁS)'  
+cont'd tag: '(CONTINÚA)'
+
+Scene headings: 'INT.', 'EXT.', 'INT./EXT.', 'I/E' and 'EST.'.
