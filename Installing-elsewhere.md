@@ -3,7 +3,7 @@ Wrap is written in pure Go and can thus be used on any platform supported by it.
 
 Simply install Go ([golang.org](https://golang.org/)) and execute the following commands:
 ```
-go get -u github.com/Wraparound/wrap
+go get -u github.com/Wraparound/wrap/cmd/wrap
 ```
 
 This will first download the source code and then build the project and put the file in `$GOPATH/bin`. Updating is done using the same command.
