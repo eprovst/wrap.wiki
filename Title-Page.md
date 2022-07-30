@@ -5,6 +5,12 @@ This is the most important field, it specifies the kind of script we're dealing 
 - Screenplay (default)
 - Stageplay
 
+To switch output type to stageplay, simply add an inline `Key: value` pair to your title page. E.g.:
+```
+Title: The Picture of Dorian Gray
+Type: stageplay
+```
+
 ### Title, Subtitle, Draft date, Notes, Contact and Copyright
 These are used by Wraparound PDF to generate the title page.
 
